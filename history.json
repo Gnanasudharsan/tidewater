@@ -1007,5 +1007,21 @@
   "integration_passed": true,
   "warm_reconcile_passed": true,
   "parity_passed": true
+ },
+ {
+  "status": "failed",
+  "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/47537094735",
+  "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
+  "timestamp_utc": "2026-12-05T15:36:34Z",
+  "events_processed": null,
+  "rows_reconciled": null,
+  "duplicates_in_silver": null,
+  "hash_match_pct": null,
+  "latency_ms": null,
+  "latency_cold_ms": null,
+  "chaos": [],
+  "integration_passed": false,
+  "warm_reconcile_passed": null,
+  "parity_passed": false
  }
 ]
