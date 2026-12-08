@@ -1,37 +1,6 @@
 [
  {
   "status": "passed",
-  "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/42434793647",
-  "commit_sha": "41a4ab767e3be7c5f5e5ca87fb38387cb871aebb",
-  "timestamp_utc": "2026-11-08T01:48:31Z",
-  "events_processed": 1000,
-  "rows_reconciled": 2125,
-  "duplicates_in_silver": 0,
-  "hash_match_pct": 100.0,
-  "latency_ms": {
-   "p50": 69700,
-   "p95": 69700,
-   "batches": 1
-  },
-  "chaos": [
-   {
-    "name": "01_kill_bronze_mid_batch",
-    "passed": true,
-    "notes": "PASS: 3 mid-batch kills + 1 post-commit crash, every offset exactly once",
-    "seconds": 173
-   },
-   {
-    "name": "04_malformed_events",
-    "passed": true,
-    "notes": "PASS: malformed records quarantined with reasons; streams never stopped",
-    "seconds": 241
-   }
-  ],
-  "integration_passed": true,
-  "parity_passed": true
- },
- {
-  "status": "passed",
   "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/42436370460",
   "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
   "timestamp_utc": "2026-11-08T02:14:24Z",
@@ -1055,6 +1024,43 @@
     "passed": true,
     "notes": "PASS: malformed records quarantined with reasons; streams never stopped",
     "seconds": 253
+   }
+  ],
+  "integration_passed": true,
+  "warm_reconcile_passed": true,
+  "parity_passed": true
+ },
+ {
+  "status": "passed",
+  "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/48129092597",
+  "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
+  "timestamp_utc": "2026-12-08T18:39:26Z",
+  "events_processed": 1600,
+  "rows_reconciled": 3176,
+  "duplicates_in_silver": 0,
+  "hash_match_pct": 100.0,
+  "latency_ms": {
+   "p50": 94250,
+   "p95": 126000,
+   "batches": 2
+  },
+  "latency_cold_ms": {
+   "p50": 79800,
+   "p95": 79800,
+   "batches": 1
+  },
+  "chaos": [
+   {
+    "name": "01_kill_bronze_mid_batch",
+    "passed": true,
+    "notes": "PASS: 3 mid-batch kills + 1 post-commit crash, every offset exactly once",
+    "seconds": 207
+   },
+   {
+    "name": "04_malformed_events",
+    "passed": true,
+    "notes": "PASS: malformed records quarantined with reasons; streams never stopped",
+    "seconds": 261
    }
   ],
   "integration_passed": true,
