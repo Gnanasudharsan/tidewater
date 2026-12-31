@@ -1,21 +1,5 @@
 [
  {
-  "status": "failed",
-  "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/46278818560",
-  "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
-  "timestamp_utc": "2026-11-29T15:31:35Z",
-  "events_processed": null,
-  "rows_reconciled": null,
-  "duplicates_in_silver": null,
-  "hash_match_pct": null,
-  "latency_ms": null,
-  "latency_cold_ms": null,
-  "chaos": [],
-  "integration_passed": false,
-  "warm_reconcile_passed": null,
-  "parity_passed": false
- },
- {
   "status": "passed",
   "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/46491960976",
   "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
@@ -1034,6 +1018,43 @@
     "passed": true,
     "notes": "PASS: 3 mid-batch kills + 1 post-commit crash, every offset exactly once",
     "seconds": 143
+   },
+   {
+    "name": "04_malformed_events",
+    "passed": true,
+    "notes": "PASS: malformed records quarantined with reasons; streams never stopped",
+    "seconds": 201
+   }
+  ],
+  "integration_passed": true,
+  "warm_reconcile_passed": true,
+  "parity_passed": true
+ },
+ {
+  "status": "passed",
+  "run_url": "https://github.com/Gnanasudharsan/tidewater/actions/runs/52981899870",
+  "commit_sha": "bd557e441ecec557522058321ef51043199f6c3a",
+  "timestamp_utc": "2026-12-31T14:43:13Z",
+  "events_processed": 1600,
+  "rows_reconciled": 3199,
+  "duplicates_in_silver": 0,
+  "hash_match_pct": 100.0,
+  "latency_ms": {
+   "p50": 60800,
+   "p95": 79000,
+   "batches": 2
+  },
+  "latency_cold_ms": {
+   "p50": 52100,
+   "p95": 52100,
+   "batches": 1
+  },
+  "chaos": [
+   {
+    "name": "01_kill_bronze_mid_batch",
+    "passed": true,
+    "notes": "PASS: 3 mid-batch kills + 1 post-commit crash, every offset exactly once",
+    "seconds": 149
    },
    {
     "name": "04_malformed_events",
